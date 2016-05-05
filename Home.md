@@ -7,7 +7,7 @@ Welcome to the calidad-del-aire-webapp wiki!
 - bower
 - grunt
 
-how to install
+### how to install
 
 - clone repo
 - npm install
